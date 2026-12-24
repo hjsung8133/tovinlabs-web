@@ -1,0 +1,7 @@
+{
+  // 정적 사이트 — dist/만 올린다. 이 파일이 없으면 배포 때 wrangler가 어댑터를 자동 추가하다 실패할 수 있다
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tovinlabs-web",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./dist" }
+}
